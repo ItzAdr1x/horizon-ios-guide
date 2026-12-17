@@ -13,7 +13,7 @@ documents how to get it built on GitHub's macOS runners instead of your own Mac.
 
 ## How it works
 
-``` 
+```
 your PC                       your PRIVATE repo               your PUBLIC fork
 prepare game files   ──zip──▶ release "assets"  ──download──▶  GitHub Actions (macOS)
 (Horizon launcher)                                              builds Horizon.ipa
